@@ -1,0 +1,4 @@
+mts
+output.txt
+*.o
+.DS_Store
